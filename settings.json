@@ -1,0 +1,8 @@
+{
+  "_说明": "把要改的配置写在这里，放到 exe 旁边即可生效，不用重新打包。键名要和 config.py 里的一致。",
+  "_停止热键例子": "STOP_HOTKEY 可改成 end / home / scroll lock / f8 等，避开被 Steam 截图占用的 F12",
+  "STOP_HOTKEY": "f12",
+  "THRESHOLD": 0.80,
+  "LOOT_MIN_TIME": 45,
+  "MAP_LOAD_WAIT": 10
+}

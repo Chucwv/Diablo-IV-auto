@@ -1,0 +1,35 @@
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# ===== 打包产物 =====
+build/
+dist/
+*.spec
+
+# ===== 个人数据（不要上传：含好友名/标定/录制等隐私）=====
+calib.json
+paths/*.json
+error.log
+captures/
+
+# ===== 体积大 / 可下载，不入库 =====
+tessdata/*.traineddata
+Tesseract-OCR/
+
+# ===== 开发用的整屏截图（可能含账号/角色信息）=====
+/*.png
+/*.jpg
+/*.bmp
+
+# 保留示例模板（小图、UI 元素），不被上面的根级 png 规则误伤
+!templates/
+!avoid/
+
+# ===== 系统 =====
+Thumbs.db
+desktop.ini
+.DS_Store

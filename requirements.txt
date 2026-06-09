@@ -1,0 +1,9 @@
+opencv-python
+numpy
+mss
+pygetwindow
+pyperclip
+pydirectinput
+keyboard
+mouse         # 录制真实输入事件（recorder.py）
+pytesseract   # OCR 读掉落名字（需另装 Tesseract-OCR 引擎 + chi_sim 中文包，见 README）
